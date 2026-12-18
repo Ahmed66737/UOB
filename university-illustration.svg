@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">University building illustration</title>
+<desc id="desc">A simple drawing of a university building with columns, windows and a central entrance.</desc>
+<rect width="900" height="560" fill="#e8f0f4"/>
+<circle cx="735" cy="112" r="52" fill="#d6a84f" opacity=".8"/>
+<path d="M110 445h680v30H110z" fill="#173653"/>
+<path d="M160 230 450 105l290 125z" fill="#245d78"/>
+<path d="M205 232h490v205H205z" fill="#fff"/>
+<path d="M180 225h540v22H180z" fill="#d6a84f"/>
+<path d="M255 260h42v175h-42zM365 260h42v175h-42zM475 260h42v175h-42zM585 260h42v175h-42z" fill="#dce7ed"/>
+<path d="M420 330h60v107h-60z" fill="#173653"/>
+<path d="M435 345h30v92h-30z" fill="#d6a84f"/>
+<path d="M220 250h460" stroke="#173653" stroke-width="7"/>
+<path d="M150 445h600" stroke="#d6a84f" stroke-width="9"/>
+<text x="450" y="510" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#173653">UNIVERSITY OF BABYLON</text>
+</svg>

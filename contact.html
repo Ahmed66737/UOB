@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact information and a demonstration contact form for the University of Babylon information project.">
+    <title>University of Babylon | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="University of Babylon information home">
+                <span class="brand-mark">U</span>
+                <span>University of Babylon</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a class="active" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1>Contact information</h1>
+                <p>Use the official contact details below for university enquiries.</p>
+            </div>
+        </section>
+
+        <section class="section container contact-layout">
+            <div class="contact-details">
+                <p class="eyebrow">OFFICIAL DETAILS</p>
+                <h2>University of Babylon</h2>
+                <div class="contact-item"><span class="contact-symbol">⌖</span><div><h3>Address</h3><p>P.O. Box 4, Hillah, Babil, Iraq</p></div></div>
+                <div class="contact-item"><span class="contact-symbol">☎</span><div><h3>Telephone</h3><p><a href="tel:+9647803678193">+964 780 367 8193</a></p></div></div>
+                <div class="contact-item"><span class="contact-symbol">@</span><div><h3>Email</h3><p><a href="mailto:admin@uobabylon.edu.iq">admin@uobabylon.edu.iq</a></p></div></div>
+                <a class="button" href="https://en.uobabylon.edu.iq/" target="_blank" rel="noopener">Visit official website</a>
+                <p class="small-note">Contact details are taken from the university's official website. Check there for updates.</p>
+            </div>
+
+            <div class="form-panel">
+                <p class="eyebrow">SEND A MESSAGE</p>
+                <h2>Contact form</h2>
+                <form id="contactForm">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button class="button form-button" type="submit">Submit message</button>
+                    <p id="formResult" class="form-result" aria-live="polite"></p>
+                </form>
+                <p class="small-note">Demonstration only: this form does not send or store messages. Use the official email above to contact the university.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>University of Babylon Information Website</p>
+            <p>Student web design project • <span id="year">2026</span></p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
